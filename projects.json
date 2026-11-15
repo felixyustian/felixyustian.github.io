@@ -21,11 +21,19 @@
     },
     {
       "name": "NexaPaw Buddy",
-      "description": "A small desktop and phone companion that shows what my Claude Code sessions are doing and opens the NexaPaw Assistant chat."
+      "description": "A small desktop and phone companion that shows what my Claude Code sessions are doing, keeps an eye on token use and plan limits, and opens the NexaPaw Assistant chat."
     },
     {
       "name": "Link2Mac",
       "description": "Links an Android phone to a Mac: notifications, messages, files, the clipboard and screen mirroring."
+    },
+    {
+      "name": "Furball Frenzy",
+      "description": "An original 3D critter kart racer for Android, iPhone, iPad and the Mac, with eight racers, four tracks and AI rivals, playable offline."
+    },
+    {
+      "name": "Finder Cut",
+      "description": "Adds Cut and Paste to Finder's right-click menu on macOS, so files can be moved the way they are on Windows."
     },
     {
       "name": "Notch Pulse",
