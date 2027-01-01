@@ -2,7 +2,7 @@
 
 ### Senior Computer Vision Engineer & CV Team Lead | Edge AI & ML Systems Architect | LLM & Agentic Systems
 
-Senior AI/ML engineer and researcher with **10+ years** of building and deploying intelligent autonomous systems — from **Edge AI** (TensorRT, NVIDIA Jetson) and real-time computer-vision pipelines to **LLM-powered agentic workflows** (LangChain, LangGraph, MCP). I bridge hardware-level optimization and high-level AI architecture: sub-66.7 ms latency on 15 simultaneous 1080p streams with TensorRT FP16 on one end, enterprise agentic systems for banking risk and fraud analytics on the other.
+Senior AI/ML engineer and researcher with **10+ years** of building and deploying intelligent autonomous systems — from **Edge AI** (TensorRT, NVIDIA Jetson) and real-time computer-vision pipelines to **LLM-powered agentic workflows** (LangChain, LangGraph, MCP). I bridge hardware-level optimization and high-level AI architecture: an edge PPE-monitoring system designed for 15 simultaneous 1080p streams, with YOLO11s inference cut from 7.71 ms to 2.89 ms using TensorRT FP16 (benchmarked on an NVIDIA T4) on one end, enterprise agentic systems for banking risk and fraud analytics on the other.
 
 Now **Senior Computer Vision Engineer & CV Team Lead at Sigmawave AI (Singapore)**, leading multi-camera computer-vision systems for edge deployment, and **AI Architect & Technical Lead at V-TEKI**.
 
@@ -91,7 +91,7 @@ Languages        │ Indonesian & Javanese (Native) · English — TOEFL iBT 80 
   `Python · NumPy · OpenCV · optional torchvision`
 
 - **[PPE_Detection_TensorRT](https://github.com/felixyustian/PPE_Detection_TensorRT)**
-  Enterprise-grade PPE compliance monitoring on **NVIDIA Jetson**: YOLOv11 with TensorRT FP16 quantization and **zero mAP degradation**, PyTorch Forward Hooks for Layer-Collapse mitigation, and an async FastAPI gateway handling **15 simultaneous 1080p RTSP streams at ≤66.7 ms latency**. Domain-Driven Design architecture.
+  PPE compliance monitoring architecture for **NVIDIA Jetson**, designed for **15 simultaneous 1080p RTSP streams within a 66.7 ms per-batch latency budget**. TensorRT FP16 cut YOLO11s inference from **7.71 ms to 2.89 ms**, benchmarked on an NVIDIA T4 with one image at a time. Includes PyTorch Forward Hooks for Layer-Collapse analysis, an async FastAPI gateway and a Domain-Driven Design architecture.
   `Python · PyTorch · TensorRT · YOLOv11 · FastAPI · Docker · NVIDIA Jetson · C++`
 
 - **[kyc-vision-system](https://github.com/felixyustian/kyc-vision-system)**
@@ -105,6 +105,10 @@ Languages        │ Indonesian & Javanese (Native) · English — TOEFL iBT 80 
 ---
 
 ### 🧠 Generative AI & Agentic Systems
+
+- **[ai-pm-workshop](https://github.com/felixyustian/ai-pm-workshop)** *(MurzEdu Workshop 2026)*
+  Build Your AI Project Manager: a bilingual (EN/ID) workshop on agentic AI for project managers, with slides, presenter and audience handouts, and a hands-on multi-agent PM assistant that runs fully locally with no API keys.
+  `Python · CrewAI · Ollama · Llama 3.1`
 
 - **[enterprise_ai_context_engine_fraud_risk_marketing](https://github.com/felixyustian/enterprise_ai_context_engine_fraud_risk_marketing)**
   Enterprise AI Context Engine powered by **LangGraph + MCP + Gemini API**, unifying AML/Fraud detection, Credit Risk underwriting, and Marketing Analytics via cyclic multi-agent orchestration, dynamic tool registration, and a human-readable explainability layer for compliance.
@@ -184,6 +188,22 @@ Languages        │ Indonesian & Javanese (Native) · English — TOEFL iBT 80 
 
 - **[felixyustian.github.io](https://github.com/felixyustian/felixyustian.github.io)**
   This profile on GitHub Pages, with a [live projects page](https://felixyustian.github.io/projects.html) fed by the GitHub API. Personal website: [felixsetiono.my.id](https://felixsetiono.my.id).
+
+### 🔒 Private Builds
+
+Recent apps and tools in private repositories (no public code):
+
+- **NexaPaw HQ** — a 3D virtual office where my AI coding agents work, each with its own room and routine.
+- **NexaPaw Buddy** — a small desktop and phone companion that shows what my Claude Code sessions are doing, keeps an eye on token use and plan limits, and opens the NexaPaw Assistant chat.
+- **Link2Mac** — links an Android phone to a Mac: notifications, messages, files, the clipboard and screen mirroring.
+- **Furball Frenzy** — an original 3D critter kart racer for Android, iPhone, iPad and the Mac, with eight racers, four tracks and AI rivals, playable offline.
+- **Finder Cut** — adds Cut and Paste to Finder's right-click menu on macOS, so files can be moved the way they are on Windows.
+- **Notch Pulse** — animates the Mac's camera notch, Dynamic Island style, when charging, getting notifications and locking.
+- **VOD Downloader** — download videos or MP3s from popular video sites and get AI summaries of them, on macOS, Windows and Android.
+- **BatteryRing** — a battery and notification light ring around the phone's front camera, with charging animations.
+- **Lumens Launcher** — a fast, privacy-first Android launcher that can bring over your Nova Launcher home screen.
+- **Glass Weather** — glass-style clock and weather widgets for the Android home screen.
+- **FaceUnlock for macOS** — Face ID-style face unlock for the Mac, using its built-in camera, and it warns you when someone else is looking at your screen.
 
 ---
 

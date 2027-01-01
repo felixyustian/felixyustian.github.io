@@ -29,7 +29,7 @@ description: Curriculum vitae of Felix Yustian Setiono, Senior Computer Vision E
 </header>
 
 <h2>Professional Summary</h2>
-<p>Senior AI/ML engineer and researcher with 10+ years of experience building and deploying intelligent autonomous systems — from Edge AI (TensorRT, NVIDIA Jetson) and real-time computer vision pipelines to LLM-powered Agentic Workflows (LangChain, LangGraph, MCP). Proven ability to bridge hardware-level optimization with high-level AI architecture: delivering sub-66.7 ms latency on 15 simultaneous 1080p streams using TensorRT FP16 quantization, and designing enterprise agentic systems for banking risk and fraud analytics. Now Senior Computer Vision Engineer & CV Team Lead at Sigmawave AI (Singapore), leading multi-camera computer-vision systems for edge deployment. Semi-Finalist (Top 100) at Pan-SEA AI Developer Challenge 2025 and Finalist (Top 80) at BRIN AIDeaNation 2025 and 2026.</p>
+<p>Senior AI/ML engineer and researcher with 10+ years of experience building and deploying intelligent autonomous systems — from Edge AI (TensorRT, NVIDIA Jetson) and real-time computer vision pipelines to LLM-powered Agentic Workflows (LangChain, LangGraph, MCP). Proven ability to bridge hardware-level optimization with high-level AI architecture: designing an edge PPE-monitoring system for 15 simultaneous 1080p streams and cutting YOLO11s inference from 7.71 ms to 2.89 ms with TensorRT FP16 (benchmarked on an NVIDIA T4), and designing enterprise agentic systems for banking risk and fraud analytics. Now Senior Computer Vision Engineer & CV Team Lead at Sigmawave AI (Singapore), leading multi-camera computer-vision systems for edge deployment. Semi-Finalist (Top 100) at Pan-SEA AI Developer Challenge 2025 and Finalist (Top 80) at BRIN AIDeaNation 2025 and 2026.</p>
 <p class="note">Research metrics: Google Scholar — 40 citations, h-index 4 | Scopus — 18 citations, h-index 3.</p>
 
 <h2>Technical Skills</h2>
@@ -121,8 +121,9 @@ description: Curriculum vitae of Felix Yustian Setiono, Senior Computer Vision E
 </ul>
 <h3>PPE Compliance Monitoring — Edge AI Architecture <span class="meta">— Enterprise Computer Vision | 2024 – Present</span></h3>
 <ul>
-<li>Built an enterprise-grade Edge AI system on NVIDIA Jetson using YOLOv11 with TensorRT FP16 quantization, achieving zero mAP degradation while meeting a strict ≤66.7ms latency budget across 15 simultaneous 1080p RTSP streams.</li>
-<li>Engineered PyTorch Forward Hooks for predictive tensor analysis (Layer Collapse mitigation) and an asynchronous FastAPI backend for production-scale video processing.</li>
+<li>PPE compliance monitoring architecture for NVIDIA Jetson, designed for 15 simultaneous 1080p RTSP streams within a 66.7 ms per-batch latency budget.</li>
+<li>TensorRT FP16 cut YOLO11s inference from 7.71 ms to 2.89 ms, benchmarked on an NVIDIA T4 with one image at a time.</li>
+<li>Includes PyTorch Forward Hooks for Layer-Collapse analysis, an async FastAPI gateway and a Domain-Driven Design architecture.</li>
 <li>Stack: Python, PyTorch, TensorRT, YOLOv11, FastAPI, Docker, NVIDIA Jetson, C++</li>
 </ul>
 <h3>KYC Vision System — Document Verification Microservice <span class="meta">— Production Computer Vision / FinTech | 2025 – Present</span></h3>
