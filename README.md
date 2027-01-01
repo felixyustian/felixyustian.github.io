@@ -122,6 +122,10 @@ Languages        │ Indonesian & Javanese (Native) · English — TOEFL iBT 80 
   Next.js + GPT-4o pipeline for multi-step document workflows: Zod-enforced structured outputs, tenant-isolated RAG context, and a self-scored confidence gate that hands low-confidence cases to human review.
   `Next.js · TypeScript · GPT-4o · Zod · RAG`
 
+- **[agentic-pipeline](https://github.com/felixyustian/agentic-pipeline)**
+  Reference implementation of an agentic document-processing pipeline in TypeScript with GPT-4o: document classification, invoice data extraction, RAG, three-tier confidence scoring with human-in-the-loop escalation, and an evaluation benchmark with regression detection.
+  `TypeScript · Node.js · GPT-4o · OpenAI text-embedding-3-small · Zod · Vitest`
+
 - **[edusenseai](https://github.com/felixyustian/edusenseai)**
   Adaptive learning platform with a Claude-powered tutor and quiz generator, course library, learning analytics, and XP / badge gamification.
   `FastAPI · Claude API · React 18 · Vite · SQLAlchemy · Tailwind CSS`
@@ -179,8 +183,8 @@ Languages        │ Indonesian & Javanese (Native) · English — TOEFL iBT 80 
   `JavaScript · Monte Carlo · Vercel Functions · GitHub Actions`
 
 - **[semarang-smart-city](https://github.com/felixyustian/semarang-smart-city)** — 🌐 [Live](https://semarangsmartcity.vercel.app/)
-  Interactive single-file microsite for a ten-year smart-city master plan for Kota Semarang (2026–2035): governance, transport, flood and subsidence resilience, and public services across four phases with go / no-go gates.
-  `HTML · CSS · JavaScript`
+  Interactive bilingual (EN / ID) single-page microsite for a ten-year smart-city master plan for Kota Semarang (2026–2035): governance, transport, flood and subsidence resilience, and public services across four phases with go / no-go gates, plus a Live view of public city data (weather, tide, air quality, earthquakes).
+  `HTML · CSS · JavaScript · Leaflet · Vercel Functions (Node.js)`
 
 - **[django_quizapp](https://github.com/felixyustian/django_quizapp)**
   AI-powered quiz platform: Django MVC, contextual AI question generation, and real-time scoring.
