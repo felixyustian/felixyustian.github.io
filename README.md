@@ -71,7 +71,7 @@ Languages        │ Indonesian & Javanese (Native) · English — TOEFL iBT 80 
   `Python · FastAPI · React / TypeScript / Vite · SQLite · Claude / OpenAI / Gemini APIs · Sectors API`
 
 - **[zkktp](https://github.com/felixyustian/zkktp)** *(Coinfest Asia 2026)*
-  **zkKTP** — privacy-preserving proof-of-personhood for Indonesia: verify a KTP off-chain (Go gateway, KTP OCR + NIK validation, quality gate, liveness / selfie match, calibrated confidence gate), then mint a non-transferable **ERC-5192 soulbound credential** from an EIP-712 attestation. KTP, NIK and biometrics never touch the chain; a zero-knowledge unlinkability circuit is the roadmap upgrade.
+  **zkKTP** — hackathon prototype of privacy-preserving proof-of-personhood for Indonesia. Built: off-chain KTP verification (Go gateway, KTP OCR + NIK validation, quality gate, liveness / selfie match, calibrated confidence gate). In progress: minting a non-transferable **ERC-5192 soulbound credential** from an EIP-712 attestation. Designed so that KTP, NIK and biometrics never touch the chain; a zero-knowledge unlinkability circuit is a stretch goal.
   `Go 1.22 · Python 3.11 · FastAPI · OpenCV · Tesseract · React / wagmi · Solidity 0.8.24 · Foundry · Lisk Sepolia`
 
 - **[jaga-perairan](https://github.com/felixyustian/jaga-perairan)** *(BRIN AIDeaNation 2026)*
@@ -267,7 +267,7 @@ Lead Trainer for a 30-hour Virtual Instructor-Led Training (VILT) on advanced Pr
 
 - Architected and deployed real-time computer vision pipelines (PyTorch, OpenCV, C++) onto constrained edge hardware — Raspberry Pi and Pixhawk — for autonomous UAV, AUV, and AGV platforms competing in national robotics contests (KRTI, KRBAI, KRTMI)
 - Founded and led the university robotics team across 10+ national competitions; **1st Place** AEROCREATION 2017 (ITB) and **5th nationally**, Indonesian Aerial Robotics Contest 2016 (1 of 5 teams to finish the full autonomous mission)
-- Built an end-to-end ML pipeline for human emotional-state estimation via multisensory data fusion (HRV + motion); published in Jurnal Elektrika USM (Oct 2024)
+- Built an end-to-end ML pipeline for human emotional-state estimation via multisensory data fusion (HRV + motion); presented at IEEE IRC 2020 and ICCAS 2021; published in Jurnal Elektrika USM (Oct 2024)
 - Supervised 10+ concurrent student research teams annually across the full hardware-to-deployment lifecycle; introduced Git-based version control and structured ML evaluation workflows across the lab
 - Designed and delivered undergraduate courses in Embedded Systems, AI/ML Applications, and Autonomous Robotics to cohorts of 20–40 students per semester
 - **Research metrics:** Google Scholar — 40 citations, h-index 4 | Scopus ID 5326490710 — 18 citations, h-index 3
